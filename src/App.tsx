@@ -32,7 +32,7 @@ const projects = [
     description:
       "Interface para atendimento e acompanhamento de chamados, com navegação entre páginas e organização de componentes.",
     tech: ["React", "TypeScript", "Vite", "React Router"],
-    github: "https://github.com/Eduardo-pwbr",
+    github: "https://github.com/Eduardo-pwbr/SistemaDeChamados-Eduardo-Franca",
   },
 ];
 
