@@ -18,7 +18,7 @@ const projects = [
     description:
       "Aplicação web para gerenciamento de tarefas com autenticação, integração com Firebase/Firestore e atualização em tempo real.",
     tech: ["React", "TypeScript", "Firebase", "Firestore"],
-    github: "https://github.com/Eduardo-pwbr/Eduardopwbr-Tarefas",
+    github: "",
   },
   {
     title: "Locadora Prime",
